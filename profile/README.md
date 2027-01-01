@@ -5,6 +5,9 @@ Small, native, open source tools for macOS.
 | Tool | What it does |
 |---|---|
 | [Paw Island](https://github.com/CommonPaw/paw-island) | Turns the notch into an island with music, timers, files, notes, a terminal and more |
+| [Paw Trackpad](https://github.com/CommonPaw/paw-trackpad) | Hold a key, and one finger on the trackpad changes the volume, taps buttons and draws shapes that run actions |
+
+They share one look, from [PawKit](https://github.com/CommonPaw/paw-kit), a small design system in Swift.
 
 **Native:** Swift, SwiftUI and AppKit, no web views.
 **Light:** driven by events, and what is off uses nothing.
